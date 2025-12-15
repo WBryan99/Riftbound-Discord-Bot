@@ -1,0 +1,10 @@
+# Python environment files and temporary files
+__pycache__/
+*.pyc
+
+# Operating System temporary files
+.DS_Store # Mac users
+
+# Log files created by your running bot
+# This prevents uploading the database file that your bot creates locally.
+riftbound_data.db
